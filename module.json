@@ -1,0 +1,10 @@
+{
+	"name": "GamecmsMigration",
+	"version": "1.0.1",
+	"description": "Миграция пользователей из GameCMS.",
+	"authors": ["Flames"],
+	"providers": [
+		"Flute\\Modules\\GamecmsMigration\\Providers\\GamecmsMigrationProvider"
+	],
+	"dependencies": {}
+}
